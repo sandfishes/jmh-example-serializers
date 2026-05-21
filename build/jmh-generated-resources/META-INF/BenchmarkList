@@ -1,0 +1,3 @@
+JMH S 22 cerial.CerialBenchmark S 49 cerial.jmh_generated.CerialBenchmark_gson_jmhTest S 4 gson S 10 Throughput E A 1 1 1 E E E E E E E E E E E E E E E E E 
+JMH S 22 cerial.CerialBenchmark S 52 cerial.jmh_generated.CerialBenchmark_jackson_jmhTest S 7 jackson S 10 Throughput E A 1 1 1 E E E E E E E E E E E E E E E E E 
+JMH S 22 cerial.CerialBenchmark S 50 cerial.jmh_generated.CerialBenchmark_moshi_jmhTest S 5 moshi S 10 Throughput E A 1 1 1 E E E E E E E E E E E E E E E E E 

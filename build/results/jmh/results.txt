@@ -1,0 +1,4 @@
+Benchmark                 Mode  Cnt        Score        Error  Units
+CerialBenchmark.gson     thrpt    5  2948256.899 ±  40254.196  ops/s
+CerialBenchmark.jackson  thrpt    5  3286845.388 ±  21799.476  ops/s
+CerialBenchmark.moshi    thrpt    5  2150022.651 ± 120305.323  ops/s
